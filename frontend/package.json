@@ -1,0 +1,61 @@
+{
+  "name": "vtm-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "build:staging": "dotenv -e .env.staging -- next build",
+    "build:prod": "dotenv -e .env.production -- next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@deemlol/next-icons": "^0.1.9",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^7.3.11",
+    "@mui/material": "^7.3.11",
+    "@mui/x-date-pickers": "^8.29.6",
+    "@mui/x-date-pickers-pro": "^8.29.6",
+    "@types/react-vertical-timeline-component": "^3.3.6",
+    "axios": "^1.21.1",
+    "base-64": "^1.0.0",
+    "chartjs-plugin-datalabels": "^2.2.0",
+    "dayjs": "^1.11.23",
+    "dompurify": "^3.4.18",
+    "dotenv-cli": "^11.1.0",
+    "echarts-for-react": "^3.1.0",
+    "framer-motion": "^12.40.0",
+    "lucide-react": "^0.545.0",
+    "next": "^15.5.29",
+    "next-themes": "^0.4.6",
+    "react": "^19.3.1",
+    "react-apexcharts": "^1.7.0",
+    "react-chartjs-2": "^5.3.1",
+    "react-chrono": "^3.3.3",
+    "react-datepicker": "^8.7.0",
+    "react-dom": "^19.3.1",
+    "react-flatpickr": "^4.0.11",
+    "react-hot-toast": "^2.6.1",
+    "react-icons": "^5.7.0",
+    "react-redux": "^9.3.1",
+    "react-select": "^5.10.2",
+    "react-vertical-timeline-component": "^4.0.0",
+    "recharts": "^3.11.0",
+    "swr": "^2.5.1",
+    "uuid": "^13.0.0"
+  },
+  "overrides": {
+    "postcss": "^8.5.15"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/base-64": "^1.0.2",
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5"
+  }
+}
